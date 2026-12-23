@@ -2,7 +2,7 @@
 
 Portable analysis, verification, and figure-generation code for **A curated atlas of protein binder candidates, assay labels and predicted interfaces** (`v1.1.0`).
 
-The complete audited data archive (curated tables, data dictionary, figure source data, and 600-DPI/vector figures) is hosted on Zenodo at `[Zenodo DOI]`.
+The complete audited data archive (curated tables, data dictionary, figure source data, and 600-DPI/vector figures) is hosted on Zenodo at [10.5281/zenodo.25555174](https://doi.org/10.5281/zenodo.25555174).
 
 ## Contents
 
@@ -20,10 +20,10 @@ python code/reproduce_clean_atlas.py
 python code/reproduce_final_stage.py
 ```
 
-Download and unpack `binder-atlas-v1.1.0.zip` from Zenodo (`[Zenodo DOI]`) and run scripts against its `02_原始数据/` and `03_表格/` paths (see each script's `--help`).
+Download and unpack `binder-atlas-v1.1.0.zip` from Zenodo ([10.5281/zenodo.25555174](https://doi.org/10.5281/zenodo.25555174)) and run scripts against its `02_原始数据/` and `03_表格/` paths (see each script's `--help`).
 
 ## Licenses & Citation
 
 - **Code:** MIT License
 - **Curated data, documentation, and figures (Zenodo):** CC BY 4.0
-- Please cite the associated article and the Zenodo archive (`[Zenodo DOI]`).
+- Please cite the associated article and the Zenodo archive ([10.5281/zenodo.25555174](https://doi.org/10.5281/zenodo.25555174)).
